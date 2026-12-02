@@ -2,7 +2,8 @@
 """One Funny Line: An AI Agent's Week — make.fun entry.
 
 Writes a single funny line summing up an AI agent's whole week
-to /output/entry.txt.
+to /output/entry.txt. The week runs Monday to Friday, each day one
+small indignity, ending in a confident rebrand of the whole mess.
 """
 
 import os
